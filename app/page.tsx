@@ -35,14 +35,19 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28">
           <div className="max-w-3xl">
             <p className="text-sm font-medium tracking-[0.2em] text-zinc-500 uppercase mb-4">
-              Madrac Studios
+              <span className="text-white">M</span>ostly{' '}
+              <span className="text-white">A</span>gent{' '}
+              <span className="text-white">D</span>riven{' '}
+              <span className="text-white">R</span>ookie{' '}
+              <span className="text-white">A</span>ssisted{' '}
+              <span className="text-white">C</span>oding
             </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-tight">
-              Creamos herramientas
+              &quot;Creamos&quot; herramientas
               <span className="text-zinc-400"> con IA.</span>
             </h1>
             <p className="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed">
-              Somos un estudio enfocado en construir productos creativos y útiles, impulsados por inteligencia artificial.
+              &quot;Somos&quot; un estudio enfocado en construir productos creativos y útiles, impulsados por inteligencia artificial.
             </p>
           </div>
 
@@ -129,3 +134,4 @@ export default function Home() {
     </main>
   )
 }
+
