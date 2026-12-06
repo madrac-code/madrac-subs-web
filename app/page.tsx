@@ -32,9 +32,9 @@ export default function Home() {
   return (
     <main className="min-h-screen flex flex-col pt-14 sm:pt-16">
       <section className="flex-1">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-20 sm:pt-20 sm:pb-28">
           <div className="max-w-3xl">
-            <p className="text-sm font-medium tracking-[0.2em] text-zinc-500 uppercase mb-4">
+            <p className="text-sm font-medium tracking-[0.2em] text-zinc-500 mb-4">
               <span className="text-white">M</span>ostly{' '}
               <span className="text-white">A</span>gent{' '}
               <span className="text-white">D</span>riven{' '}
@@ -43,7 +43,7 @@ export default function Home() {
               <span className="text-white">C</span>oding
             </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-tight">
-              &quot;Creamos&quot; herramientas
+              Creamos herramientas
               <span className="text-zinc-400"> con IA.</span>
             </h1>
             <p className="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed">
@@ -134,4 +134,6 @@ export default function Home() {
     </main>
   )
 }
+
+
 
