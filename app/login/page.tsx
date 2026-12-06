@@ -1,8 +1,9 @@
-'use client'
+﻿'use client'
 
 import { useSearchParams } from 'next/navigation'
 import { Suspense, useState } from 'react'
 import { createBrowserSupabaseClient } from '@/lib/supabase-browser'
+import { STUDIO_NAME } from '@/lib/constants'
 
 function LoginForm() {
   const searchParams = useSearchParams()
@@ -29,16 +30,17 @@ function LoginForm() {
   }
 
   return (
-    <main className="min-h-screen bg-zinc-950 text-white flex items-center justify-center p-6">
+    <main className="min-h-screen bg-[#0a0a0a] text-white flex items-center justify-center p-6 pt-24">
       <div className="w-full max-w-sm text-center space-y-8">
         <div>
-          <h1 className="text-3xl font-bold text-amber-400">RestoPOS</h1>
-          <p className="text-zinc-400 mt-2 text-sm">Panel de gestión para tu restaurante</p>
+          <p className="text-xs font-medium tracking-[0.2em] text-zinc-500 uppercase mb-3">Madrac Studios</p>
+          <h1 className="text-3xl font-bold text-white">{STUDIO_NAME}</h1>
+          <p className="text-zinc-400 mt-2 text-sm">Inicia sesión para continuar</p>
         </div>
 
         {(errorAuth || error) && (
           <p className="text-sm text-red-400 bg-red-950/50 rounded-lg p-3">
-            {error ?? 'No se pudo iniciar sesión. Intentá de nuevo.'}
+            {error ?? 'No se pudo iniciar sesión. Intenta de nuevo.'}
           </p>
         )}
 
@@ -49,7 +51,7 @@ function LoginForm() {
           className="w-full flex items-center justify-center gap-3 bg-white text-zinc-900 font-semibold py-3 px-4 rounded-xl hover:bg-zinc-100 disabled:opacity-60 transition-colors"
         >
           <GoogleIcon />
-          {cargando ? 'Redirigiendo…' : 'Iniciar sesión con Google'}
+          {cargando ? 'Redirigiendo...' : 'Iniciar sesión con Google'}
         </button>
       </div>
     </main>
@@ -83,8 +85,8 @@ export default function LoginPage() {
   return (
     <Suspense
       fallback={
-        <main className="min-h-screen bg-zinc-950 flex items-center justify-center text-zinc-500">
-          Cargando…
+        <main className="min-h-screen bg-[#0a0a0a] flex items-center justify-center text-zinc-500">
+          Cargando...
         </main>
       }
     >

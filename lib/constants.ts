@@ -1,7 +1,10 @@
-/** Nombre de la aplicación */
+﻿/** Nombre de la marca / estudio */
+export const STUDIO_NAME = 'MADRAC STUDIOS'
+
+/** Nombre del producto Madrac-Subs */
 export const APP_NAME = 'MADRAC-SUBS'
 
-/** Descripción corta */
+/** Descripción corta de Madrac-Subs */
 export const APP_TAGLINE =
   'Transcripción, traducción, edición y doblaje de video con IA'
 
