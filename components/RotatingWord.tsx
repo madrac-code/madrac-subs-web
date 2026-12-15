@@ -3,8 +3,8 @@
 import { useEffect, useRef, useState } from 'react'
 
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#$%&@!?*'
-const SCRAMBLE_MS = 450
-const FRAME_MS = 35
+const SCRAMBLE_MS = 600
+const FRAME_MS = 45
 
 type RotatingWordProps = {
   words: string[]
@@ -32,16 +32,9 @@ export function RotatingWord({ words, interval = 3000 }: RotatingWordProps) {
   useEffect(() => {
     if (words.length < 2) return
 
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-
     const intervalId = setInterval(() => {
       indexRef.current = (indexRef.current + 1) % words.length
       const target = words[indexRef.current]
-
-      if (reducedMotion) {
-        setDisplay(target)
-        return
-      }
 
       setScrambling(true)
       const start = performance.now()

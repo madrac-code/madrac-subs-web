@@ -93,7 +93,7 @@ const en: HomeDictionary = {
     words: ['tools', 'games', 'nonsense'],
     accessible: 'We create tools with AI.',
     description:
-      '"We are" a studio focused on building creative and useful products, powered by artificial intelligence.',
+      '"We" are a studio focused on building creative and useful products, powered by artificial intelligence.',
   },
   products: {
     title: 'Products',
