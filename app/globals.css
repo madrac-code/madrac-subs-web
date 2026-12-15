@@ -5,50 +5,22 @@ body {
   color: #e4e4e7;
 }
 
-@keyframes glitch-word {
-  0% {
-    transform: translate(0);
-    clip-path: inset(0 0 0 0);
-    text-shadow: none;
-  }
-  15% {
-    transform: translate(-2px, 1px);
-    clip-path: inset(12% 0 46% 0);
-    text-shadow: 2px 0 #f43f5e, -2px 0 #22d3ee;
-  }
-  30% {
-    transform: translate(2px, -1px);
-    clip-path: inset(58% 0 12% 0);
-    text-shadow: -2px 0 #f43f5e, 2px 0 #22d3ee;
-  }
-  45% {
-    transform: translate(-1px, 2px);
-    clip-path: inset(34% 0 38% 0);
-    text-shadow: 2px 0 #22d3ee, -2px 0 #f43f5e;
-  }
-  60% {
-    transform: translate(1px, -2px);
-    clip-path: inset(6% 0 68% 0);
-    text-shadow: -1px 0 #f43f5e, 1px 0 #22d3ee;
-  }
-  75% {
-    transform: translate(-2px, 0);
-    clip-path: inset(70% 0 4% 0);
-    text-shadow: 1px 0 #22d3ee, -1px 0 #f43f5e;
-  }
+@keyframes scramble-flicker {
+  0%,
   100% {
-    transform: translate(0);
-    clip-path: inset(0 0 0 0);
     text-shadow: none;
+  }
+  50% {
+    text-shadow: 1px 0 rgba(244, 63, 94, 0.7), -1px 0 rgba(34, 211, 238, 0.7);
   }
 }
 
-.glitch-word {
-  animation: glitch-word 450ms steps(1, end) both;
+.scrambling {
+  animation: scramble-flicker 140ms steps(2, end) infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .glitch-word {
+  .scrambling {
     animation: none;
   }
 }

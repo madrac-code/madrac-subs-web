@@ -49,7 +49,7 @@ export function HomeLanding({ locale: initialLocale }: { locale: Locale }) {
   return (
     <main className="min-h-screen flex flex-col pt-14 sm:pt-16">
       <section className="flex-1">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-20 sm:pt-20 sm:pb-28">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-12 sm:pb-24">
           <div>
             <p className="text-sm font-medium tracking-[0.2em] text-zinc-500 mb-4">
               <span className="text-white">M</span>ostly{' '}
