@@ -73,9 +73,8 @@ export function HomeLanding({ locale: initialLocale }: { locale: Locale }) {
           </div>
 
           <div className="mt-14 sm:mt-18">
-            <div className="flex items-center justify-between gap-4 mb-6">
+            <div className="mb-6">
               <h2 className="text-xl sm:text-2xl font-semibold text-white">{t.products.title}</h2>
-              <span className="text-sm text-zinc-500">{t.products.count}</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

@@ -23,7 +23,6 @@ export type HomeDictionary = {
   }
   products: {
     title: string
-    count: string
     cta: string
     items: Record<ProductKey, { description: string; badge: string }>
   }
@@ -51,7 +50,6 @@ const es: HomeDictionary = {
   },
   products: {
     title: 'Productos',
-    count: '3 productos',
     cta: 'Ver producto',
     items: {
       'madrac-subs': {
@@ -97,7 +95,6 @@ const en: HomeDictionary = {
   },
   products: {
     title: 'Products',
-    count: '3 products',
     cta: 'View product',
     items: {
       'madrac-subs': {
@@ -143,7 +140,6 @@ const pt: HomeDictionary = {
   },
   products: {
     title: 'Produtos',
-    count: '3 produtos',
     cta: 'Ver produto',
     items: {
       'madrac-subs': {
